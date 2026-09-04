@@ -28,7 +28,9 @@ Aunque he explorado diversas áreas, me considero un aprendiz constante. No me d
 
 ### 📫 ¿Cómo contactarme?
 - **LinkedIn:**
-[https://www.linkedin.com/in/kevin-alexis-castillo-castillo-5b63b434a?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/kevin-alexis-castillo-castillo-5b63b434a/)
+https://www.linkedin.com/in/kevin-alexis-castillo-castillo-5b63b434a/
+- **Portafolio:**
+https://alexis2025x.github.io/portafolio-Kevin-Alexis-Castillo-Castillo/
 
 
 *"Hay que construir soluciones, un error (y un aprendizaje) a la vez"*
